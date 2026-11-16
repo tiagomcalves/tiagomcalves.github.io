@@ -1,7 +1,14 @@
 ---
-date: '2026-11-16T15:15:56Z'
+date: '2026-11-15T15:15:56Z'
 draft: false
 title: "Don't rely on 'last modified' file attribute"
+tags: ["C++", "Windows API"]
+cover:
+  image: "dont-rely-on-last-modified-thumbnail.png"
+  # can also paste direct link from external site
+  # ex. https://i.ibb.co/K0HVPBd/paper-mod-profilemode.png
+  alt: "dont-rely-on-last-modified-thumbnail"
+  relative: false # To use relative path for cover image, used in hugo Page-bundles
 ---
 
 I was learning the fundamentals of OpenGL when I decided to write a "hot reload" for the shader code.
