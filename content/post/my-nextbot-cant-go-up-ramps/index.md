@@ -371,3 +371,7 @@ Now Bob can slide up ramps smoothly, can navigate around corners without getting
 fits the animation perfectly  
 ![fixed bbox stretch animation](images/fixed-bbox-stretch-anim.jpg)  
 
+Final result  
+{{< video src="videos/fixed-bbox.mp4" width="100%" >}}  
+
+There could be a use case where this performance saving on a particular nextbot could be useful.
