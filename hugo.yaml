@@ -1,4 +1,4 @@
-baseURL: https://tiagomcalves.github.io/tiagomcalves.github.io
+baseURL: https://tiagomcalves.github.io/
 locale: en-us
 title: Tiago Alves
 theme: PaperMod
@@ -61,8 +61,8 @@ params:
     - name: "Youtube"
       url: "https://www.youtube.com/@tiago-alves"
   editPost:
-    URL: "https://github.com/tiagomcalves/tiagomcalves.github.io/content"
-    Text: "Suggest Changes" # edit text
+    URL: "https://github.com/tiagomcalves/tiagomcalves.github.io/issues/new?title="
+    Text: "Suggest Changes (open an issue)" # edit text
     appendFilePath: true # to append file path to Edit link
     
     
